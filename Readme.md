@@ -134,7 +134,6 @@ preplace-frontend/
 └── README.md
 ```
 
-> 💡 Screenshot placeholders can be added under `docs/screenshots/`.
 
 ---
 
@@ -240,7 +239,7 @@ Visit `http://localhost:3000`.
 | GET    | `/api/problems/{id}`         | Get problem by ID               |
 | POST   | `/api/progress`              | Mark problem as solved          |
 | POST   | `/api/chatbot`               | Send query to Groq chatbot      |
-| POST   | `/api/compiler/run`          | Execute code (Piston API)       |
+| POST   |`https://emkc.org/api/v2/piston/execute`       |  Execute code (via Piston API - direct frontend call)      |
 | GET    | `/api/resume/templates`      | List LaTeX resume templates     |
 | CRUD   | `/api/admin/*`               | Admin-only endpoints            |
 
