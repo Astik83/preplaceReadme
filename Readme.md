@@ -23,7 +23,6 @@
 - [API Endpoints Overview](#-api-endpoints-overview)
 - [Testing Strategy](#-testing-strategy)
 - [Deployment](#-deployment)
-- [Screenshots & Diagrams](#-screenshots--diagrams)
 - [Contributors](#-contributors)
 - [License](#-license)
 
@@ -243,7 +242,7 @@ Visit `http://localhost:3000`.
 | GET    | `/api/resume/templates`      | List LaTeX resume templates     |
 | CRUD   | `/api/admin/*`               | Admin-only endpoints            |
 
-> 📬 Full Postman collection available in `/docs/postman_collection.json`.
+
 
 ---
 
@@ -280,7 +279,7 @@ The backend follows a **layered testing pyramid**:
 
 - **CI Integration** – GitHub Actions runs `mvn clean verify` on every push, including all tests.
 
-> 🧪 Manual API testing is documented in the Postman collection.
+
 
 ---
 
@@ -294,18 +293,7 @@ The backend follows a **layered testing pyramid**:
 
 ---
 
-## 📸 Screenshots & Diagrams
 
-All visual assets are located in the `/docs` folder:
-
-- **Architecture diagram** – `docs/diagrams/architecture.png`  
-- **Database schema** – `docs/diagrams/er_diagram.png`  
-- **Screenshots** – `docs/screenshots/`  
-  - Dashboard, DSA tracker, Chatbot interface, Resume builder, Code compiler  
-
-> 🔍 *Insert actual images here before sharing the repository.*
-
----
 
 ## 👥 Contributors
 
