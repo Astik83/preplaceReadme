@@ -85,7 +85,7 @@ The application follows a **three‑tier architecture**:
 - **Static content** (notes, aptitude, resume templates) is served as Markdown/JSON via dedicated controllers.  
 - **Security**: Stateless JWT authentication with refresh token rotation.
 
-> 📐 *Placeholder for architecture diagram – see `docs/diagrams/architecture.png`.*
+> 📐 *Placeholder for architecture diagram – see `arch.png`.*
 
 ---
 
