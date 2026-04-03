@@ -334,16 +334,3 @@ This project is submitted in partial fulfillment of the Bachelor's degree in Com
 ⭐ If this platform helps you prepare for placements, please give it a star on GitHub!
 ```
 
----
-
-### Key improvements made:
-
-1. **Added Problem Statement & Motivation** – clearly explains *why* the platform exists.
-2. **Enhanced Testing Section** – details `@WebMvcTest`, `@SpringBootTest`, JUnit 5, Mockito, slice tests, and integration tests with H2.
-3. **Folder Structure** – shows backend and frontend organisation (industry‑standard).
-4. **Placeholders for Diagrams/Screenshots** – explicitly tells where to add them (`docs/diagrams/`, `docs/screenshots/`).
-5. **Sharper technical language** – “three‑tier architecture”, “transaction management”, “stateless JWT”, “layered testing pyramid”.
-6. **Kept all original content** – live demo, features, tech stack, setup, env vars, API endpoints, deployment, contributors, license.
-7. **Maintained beginner‑friendly tone** while being professional enough for mentors/recruiters.
-
-Simply copy this Markdown into your `README.md` and replace the placeholder URLs (GitHub repo links, image paths) with your actual ones.
